@@ -1,0 +1,14 @@
+# 学習の設定．値は元の PyTorch MNIST example のデフォルトと同じ．
+batch_size: 64          # 学習時のバッチサイズ
+test_batch_size: 1000   # 評価時のバッチサイズ
+epochs: 14              # エポック数
+lr: 1.0                 # 学習率 (Adadelta)
+gamma: 0.7              # 1 エポックごとに学習率に掛ける値 (StepLR)
+seed: 1                 # 乱数シード
+log_interval: 10        # 何バッチごとに学習の損失をログに出すか
+use_accel: true         # GPU (CUDA / MPS) が使えるときに使う
+dry_run: false          # true にすると 1 エポック・1 バッチだけ実行する (動作確認用)
+save_model: true        # 学習後のモデルを保存する
+data_dir: data          # MNIST を置くディレクトリ
+output_dir: outputs     # 実験結果を保存するディレクトリ
+model_dir: models       # 学習済みモデルを保存するディレクトリ

@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# データ，学習済みモデル，実験結果は容量が大きいので Git で管理しない
+data/*
+models/*
+outputs/*
+!data/.gitkeep
+!models/.gitkeep
+!outputs/.gitkeep
+
+# OS
+.DS_Store
